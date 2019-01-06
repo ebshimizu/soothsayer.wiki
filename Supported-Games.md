@@ -6,3 +6,5 @@ You should select which game you are casting by using the menu in the top left o
   * Supported overlays: all
 * Super Smash Bros Ultimate
   * Supported overlays: `in-game`, `caster-frame`, `caster-single-frame`, `blue-team-logo`, `red-team-logo`
+
+Want more games? Feel free to submit a PR!
