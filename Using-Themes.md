@@ -16,6 +16,8 @@ Themes can be downloaded from URLs. Here's how:
 4. Click Download.
 5. If success, enjoy the new theme! If error, check the app for error messages, check that your URL is correct, and if you're still having problems, submit a bug report.
 
+Soothsayer will cache the URLs used to download themes, and will provide a button in the top right of the theme description that allows you to quickly re-download the theme from the same URL. Assuming your theme provider uploads updates to the same link every time, you shouldn't have to manually enter in another URL after the first time. If the link changes, you can simply change the URL when using the re-download option.
+
 ### Where can I get themes?
 
 You might notice that the public build for Soothsayer doesn't include any themes beyond the base examples (many of which are pretty rough). Currently, theme development has been supported by the [Casters for Hire Discord](https://discord.gg/H3DEyST). Hop on in there to get more info about the tool and currently available themes.
