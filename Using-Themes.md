@@ -4,12 +4,21 @@ A theme specifies the look of a set of overlays. You add them to a location of y
 
 ## Installing Themes
 
+Themes should be placed in separate folders inside your chosen theme directory. Each theme folder should have a `theme.json` file accessible at the root of the theme folder.
+
+### Downloading Themes
+
+Themes can be downloaded from URLs. Here's how:
+
+1. Make sure you specify a location for your theme files first.
+2. Under `Config > Themes` click the `Download` button.
+3. Enter in a URL to a ZIP file containing a theme. Theme Authors: see below for packaging instructions
+4. Click Download.
+5. If success, enjoy the new theme! If error, check the app for error messages, check that your URL is correct, and if you're still having problems, submit a bug report.
+
 ### Where can I get themes?
 
-You might notice that the public build for the caster tool doesn't include any themes beyond the base
-examples (many of which are pretty rough). Currently, theme development has been supported by
-the [Casters for Hire Discord](https://discord.gg/H3DEyST). Hop on in there to get more info about
-the tool and currently available themes.
+You might notice that the public build for Soothsayer doesn't include any themes beyond the base examples (many of which are pretty rough). Currently, theme development has been supported by the [Casters for Hire Discord](https://discord.gg/H3DEyST). Hop on in there to get more info about the tool and currently available themes.
 
 ## Writing Themes
 
@@ -47,4 +56,25 @@ my-theme
 
 At this time, themes may not provide js override files.
 
-A list of which css files affect which files can be found here.
+### CSS File List
+
+Themes must override one of the following css files to be properly loaded:
+* caster-frame.css
+  * caster-frame.html
+  * caster-single-frame.html
+  * caster-duo-frame.html
+  * caster-single-side-facts.html
+* draft.css
+  * draft.html
+* in-game.css
+  * in-game.html
+* map-select.css (Heroes of the Storm Specific)
+  * map-select.html
+  * map-select-list.html
+  * map-select-tiles.html
+* player-popups.css
+  * player-popups.html
+* single-image.css
+  * blue-team-logo.html
+  * red-team-logo.html
+  * logo.html
