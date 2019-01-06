@@ -58,6 +58,10 @@ my-theme
 
 At this time, themes may not provide js override files.
 
+### Packaging Themes
+
+To let Soothsayer automatically download your theme, you need to create a zip archive where the `theme.json` file is in the root of the archive. Soothsayer will not install the theme if it can't find this file. The app will use the `folderName` contained in `theme.json` when creating the downloaded theme's install folder.
+
 ### CSS File List
 
 Themes must override one of the following css files to be properly loaded:
