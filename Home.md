@@ -3,6 +3,6 @@ Welcome to the soothsayer wiki!
 ## Contents
 
 * [Application Setup](https://github.com/ebshimizu/soothsayer/wiki/Application-Setup)
-* Overlay Usage
+* [Overlay Usage](https://github.com/ebshimizu/soothsayer/wiki/Overlay-Usage)
 * Supported Games
 * Using Themes
