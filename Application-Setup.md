@@ -1,0 +1,1 @@
+Soothsayer is a tool that generates overlays for casting one of the supported games.
