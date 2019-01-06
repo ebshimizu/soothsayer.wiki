@@ -9,4 +9,6 @@ Soothsayer keeps the core overlay files contained within a directory in its inst
 * On Windows, this is at `[install dir]/resources/app/src/obs_src`
 * On MacOS, this is inside the app package itself. Right click the app and choose the "Show Package Contents" option, and navigate to the `resources/app/src/obs_src/` folder.
 
+See [Overlay Usage](https://github.com/ebshimizu/soothsayer/wiki/Overlay-Usage) for a list of available templates.
+
 These core files are typically used with themes (if you load them up with the default theme, you'll soon see why). In order to use themes, you'll need to set aside a separate themes folder for Soothsayer. This folder should be kept on the same hard disk as Soothsayer's install files. Make a folder for the themes, then under the `Config` tab, select that location. For more information on how to use themes, see Using Themes.
