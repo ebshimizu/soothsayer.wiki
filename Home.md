@@ -4,5 +4,5 @@ Welcome to the soothsayer wiki!
 
 * [Application Setup](https://github.com/ebshimizu/soothsayer/wiki/Application-Setup)
 * [Overlay Usage](https://github.com/ebshimizu/soothsayer/wiki/Overlay-Usage)
-* Supported Games
+* [Supported Games](https://github.com/ebshimizu/soothsayer/wiki/Supported-Games)
 * Using Themes
