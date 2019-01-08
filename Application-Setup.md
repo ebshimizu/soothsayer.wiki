@@ -3,6 +3,7 @@ Soothsayer is a tool that generates overlays for casting one of the supported ga
 ## App Setup
 
 Download and run the most recent installer from the [Releases](https://github.com/ebshimizu/soothsayer/releases) page.
+**It is strongly recommended that you install the app in a folder other than Program Files on Windows**. This will allow Soothsayer to write additional text files for use in OBS.
 After installing, run the application. On Windows systems, you may need to let the app through the Windows Firewall.
 
 Soothsayer keeps the core overlay files contained within a directory in its install location.
