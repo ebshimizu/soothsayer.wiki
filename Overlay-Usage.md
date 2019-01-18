@@ -4,6 +4,8 @@ Overlays should be added to OBS as a Browser Source using the Local File option 
 
 If you are using team logos, make sure they are on the same disk partition. OBS does not like the `file:///` protocol so the tool uses relative paths that only resolve if they're on the same partition.
 
+In order to load the overlays, **you must have Soothsayer open before OBS**. If you don't do so, the overlays will not initialize properly.
+
 ### Available Overlays
 
 * `in-game.html`
