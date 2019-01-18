@@ -84,3 +84,9 @@ Themes must override one of the following css files to be properly loaded:
   * blue-team-logo.html
   * red-team-logo.html
   * logo.html
+* stat-lower-third.css
+  * stat-lower-third.html
+* tournament-standings.css
+  * tournament-standings.html
+* ticker-lower-third.css
+  * ticker-lower-third.html
