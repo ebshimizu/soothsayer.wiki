@@ -12,7 +12,9 @@ C) Operate Tab
 D) Update button. Click this to snapshot data and send it to the overlays.
 
 The operations for the various application sections are listed on separate pages:
-* Settings and Config
+* [Settings and Config](https://github.com/ebshimizu/soothsayer/wiki/Settings:-Config-and-Options)
+  * Data Sources
+  * Data Grabbers
 * [General Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-General-Data)
 * Team Data
 * Match Data
