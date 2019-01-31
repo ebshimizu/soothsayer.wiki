@@ -57,3 +57,4 @@ In order to load the overlays, **you must have Soothsayer open before OBS**. If 
   * Base style is for demo only; you'll want to theme this for actual use.
   * Displays a popup containing player name, hero, and hero portrait.
   * Display mode controlled by options in-app
+  * Required Resolution: 1920 x 1080
