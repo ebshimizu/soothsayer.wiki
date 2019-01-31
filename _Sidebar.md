@@ -7,7 +7,7 @@
   * [General Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-General-Data)
   * [Team Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Team-Data)
   * [Match Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Match-Data)
-  * Tournament Data
+  * [Tournament Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Tournament-Data)
   * Stats
   * Ticker
   * [Overlay Setup](https://github.com/ebshimizu/soothsayer/wiki/Overlay-Usage)
