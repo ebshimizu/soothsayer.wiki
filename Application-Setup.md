@@ -6,7 +6,7 @@ Download and run the most recent installer from the [Releases](https://github.co
 **It is strongly recommended that you install the app in a folder other than Program Files on Windows**. This will allow Soothsayer to write additional text files for use in OBS.
 After installing, run the application. On Windows systems, you may need to let the app through the Windows Firewall (see below).
 
-Soothsayer keeps the core overlay files contained within a directory in its install location.
+Soothsayer keeps the core overlay files contained within a directory in its install location. There's a button titled `Open Overlay Location` in the `Settings > Config` tab.
 * On Windows, this is at `[install dir]/resources/app/src/obs_src`
 * On MacOS, this is inside the app package itself. Right click the app and choose the "Show Package Contents" option, and navigate to the `resources/app/src/obs_src/` folder.
 
