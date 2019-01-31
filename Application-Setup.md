@@ -48,6 +48,10 @@ I've kept my files right next to the app's install location. You don't necessari
 
 7. You should be good to go! Check out the other wiki pages ([Overlay Setup](https://github.com/ebshimizu/soothsayer/wiki/Overlay-Usage), Application Operation) for info about how to set up the overlays in OBS, and how to enter data into Soothsayer.
 
+8. Updating the theme and the app. The app will update automatically. You will see a notice in the top bar of the application when an update is ready. Simply close the app, wait for a few minutes, and re-open it. If you attempt to open it too soon, you may get a `Missing Shortcut Target` error or similar. Updating themes takes a bit more work, but since we already installed it from a URL, all it takes is a single click, as shown below. I recommend checking for theme updates each time the app updates.
+
+![Updating a theme](https://i.imgur.com/kgM4rUi.png)
+
 ### Why do I need to let the app through the firewall?
 
 Soothsayer operates by setting up a socket.io server on port 3005 of your machine. It uses this so that overlays set up in OBS can communicate with the application and retrieve data from the main app. This communication layer needs to be unblocked to run properly. Note that this socket will be accessible to anyone on your local network, however if they try to access it they'll only get Soothsayer data back.
