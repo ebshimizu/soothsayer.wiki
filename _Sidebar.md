@@ -2,8 +2,10 @@
 * [Using Themes](https://github.com/ebshimizu/soothsayer/wiki/Using-Themes)
 * [Application Operation](https://github.com/ebshimizu/soothsayer/wiki/Application-Operation)
   * Settings and Config
+    * Data Sources
+    * Data Grabbers
   * [General Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-General-Data)
-  * Team Data
+  * [Team Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Team-Data)
   * Match Data
   * Tournament Data
   * Stats
