@@ -1,4 +1,6 @@
-This is a list of the core template files that Soothsayer uses to generate overlays. They can be found in the `resources\app\src\obs_src` folder of the app installation. **These files will not work correctly if moved**.
+This is a list of the core template files that Soothsayer uses to generate overlays. They can be found in the `resources\app\src\obs_src` folder of the app installation. **These files will not work correctly if moved**. The app provides a shortcut to find this folder:
+
+![Open Overlay Location Button](https://i.imgur.com/fpIgtot.png)
 
 Overlays should be added to OBS as a Browser Source using the Local File option and no custom CSS. Use the recommended resolutions as the browser source size. If no resolution is listed, use any size that satisfies the given aspect ratio. 
 
