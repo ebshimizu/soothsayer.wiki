@@ -1,4 +1,4 @@
-A Stats Source enables certain overlays to display statistics. Right now, the only stat source that is supported is a Stats of the Storm database. As more sources get added, they will be documented here.
+A Stats Source enables certain overlays to display statistics (see [Stats](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Stats)). Right now, the only stat source that is supported is a Stats of the Storm database. As more sources get added, they will be documented here.
 
 ## Stats of the Storm (hots)
 ![Stats Source: Stats of the Storm](https://i.imgur.com/dyvIwW7.png)
