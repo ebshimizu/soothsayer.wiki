@@ -18,6 +18,7 @@ The team data tab displays information for each team, and provides controls for 
     * **One At A Time: Red** - Displays the five red team player popups, one at a time. Divides the popup total time evenly between the five players.
 * **Clear Players** - Clears the player and hero fields (for hots).
 * **Clear All** - Clears everything listed under Blue Team and Red Team
+* **Sync Score With Match Data** - Checking this option will make sure the match scores are synchronized with the info in the Match tab when an update occurs.
 
 ### Players, Names, and Logos
 
