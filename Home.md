@@ -6,7 +6,7 @@ Welcome to the soothsayer wiki!
 * [Using Themes](https://github.com/ebshimizu/soothsayer/wiki/Using-Themes)
 * [Application Operation](https://github.com/ebshimizu/soothsayer/wiki/Application-Operation)
   * Settings and Config
-  * General Data
+  * [General Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-General-Data)
   * Team Data
   * Match Data
   * Tournament Data
