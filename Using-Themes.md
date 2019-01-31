@@ -18,6 +18,8 @@ Themes can be downloaded from URLs. Here's how:
 
 Soothsayer will cache the URLs used to download themes, and will provide a button in the top right of the theme description that allows you to quickly re-download the theme from the same URL. Assuming your theme provider uploads updates to the same link every time, you shouldn't have to manually enter in another URL after the first time. If the link changes, you can simply change the URL when using the re-download option.
 
+![Theme Re-download](https://i.imgur.com/kgM4rUi.png)
+
 ### Where can I get themes?
 
 You might notice that the public build for Soothsayer doesn't include any themes beyond the base examples (many of which are pretty rough). You can find a list of publicly available themes on the [Public Resources](https://github.com/ebshimizu/soothsayer/wiki/Public-Resources) page. 
