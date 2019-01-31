@@ -13,12 +13,13 @@ D) Update button. Click this to snapshot data and send it to the overlays.
 
 The operations for the various application sections are listed on separate pages:
 * [Settings and Config](https://github.com/ebshimizu/soothsayer/wiki/Settings:-Config-and-Options)
-  * Data Sources
-  * Data Grabbers
+  * [Stats Sources](https://github.com/ebshimizu/soothsayer/wiki/Settings:-Stats-Sources)
+  * [Data Grabbers](https://github.com/ebshimizu/soothsayer/wiki/Settings:-Data-Grabbers)
 * [General Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-General-Data)
 * [Team Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Team-Data)
-* Match Data
-* Tournament Data
-* Stats
-* Ticker
+* [Match Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Match-Data)
+* [Tournament Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Tournament-Data)
+* [Stats](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Stats)
+* [Ticker](https://github.com/ebshimizu/soothsayer/wiki/Operation:-Ticker)
 * [Overlay Setup](https://github.com/ebshimizu/soothsayer/wiki/Overlay-Usage)
+* [Text File Output](https://github.com/ebshimizu/soothsayer/wiki/Operation:-Text-File-Output)
