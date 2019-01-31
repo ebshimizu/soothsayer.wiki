@@ -6,4 +6,4 @@
 
 ## Stats of the Storm Databases
 
-[coming soon]
+* Heroes Lounge | NA Season 1: https://www.dropbox.com/s/sn7hgclon2v959e/hl-na-season1.zip?dl=1
