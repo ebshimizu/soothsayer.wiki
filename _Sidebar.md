@@ -6,7 +6,7 @@
     * [Data Grabbers](https://github.com/ebshimizu/soothsayer/wiki/Settings:-Data-Grabbers)
   * [General Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-General-Data)
   * [Team Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Team-Data)
-  * Match Data
+  * [Match Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Match-Data)
   * Tournament Data
   * Stats
   * Ticker
