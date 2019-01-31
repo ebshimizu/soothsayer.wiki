@@ -3,7 +3,7 @@
 * [Application Operation](https://github.com/ebshimizu/soothsayer/wiki/Application-Operation)
   * [Settings and Config](https://github.com/ebshimizu/soothsayer/wiki/Settings:-Config-and-Options)
     * [Stats Sources](https://github.com/ebshimizu/soothsayer/wiki/Settings:-Stats-Sources)
-    * Data Grabbers
+    * [Data Grabbers](https://github.com/ebshimizu/soothsayer/wiki/Settings:-Data-Grabbers)
   * [General Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-General-Data)
   * [Team Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Team-Data)
   * Match Data
