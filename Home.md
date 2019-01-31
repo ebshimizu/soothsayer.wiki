@@ -5,7 +5,7 @@ Welcome to the soothsayer wiki!
 * [Application Setup](https://github.com/ebshimizu/soothsayer/wiki/Application-Setup)
 * [Using Themes](https://github.com/ebshimizu/soothsayer/wiki/Using-Themes)
 * [Application Operation](https://github.com/ebshimizu/soothsayer/wiki/Application-Operation)
-  * Settings and Config
+  * [Settings and Config](https://github.com/ebshimizu/soothsayer/wiki/Settings:-Config-and-Options)
     * Data Sources
     * Data Grabbers
   * [General Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-General-Data)
