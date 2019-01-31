@@ -11,5 +11,6 @@
   * Stats
   * Ticker
   * [Overlay Setup](https://github.com/ebshimizu/soothsayer/wiki/Overlay-Usage)
+  * Text File Output
 * [Supported Games](https://github.com/ebshimizu/soothsayer/wiki/Supported-Games)
 * [Public Resources](https://github.com/ebshimizu/soothsayer/wiki/Public-Resources)
