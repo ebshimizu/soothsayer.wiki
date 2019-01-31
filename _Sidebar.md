@@ -2,7 +2,7 @@
 * [Using Themes](https://github.com/ebshimizu/soothsayer/wiki/Using-Themes)
 * [Application Operation](https://github.com/ebshimizu/soothsayer/wiki/Application-Operation)
   * [Settings and Config](https://github.com/ebshimizu/soothsayer/wiki/Settings:-Config-and-Options)
-    * Data Sources
+    * Stats Sources
     * Data Grabbers
   * [General Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-General-Data)
   * [Team Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Team-Data)
