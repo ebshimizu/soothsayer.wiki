@@ -15,6 +15,8 @@ See [Overlay Usage](https://github.com/ebshimizu/soothsayer/wiki/Overlay-Usage) 
 
 These core files are typically used with themes (if you load them up with the default theme, you'll soon see why). In order to use themes, you'll need to set aside a separate themes folder for Soothsayer. **The theme folder should be kept on the same hard disk partition as Soothsayer's install files**. Make a folder for the themes, then under the `Config` tab, select that location. For more information on how to use themes, see Using Themes.
 
+If you need help getting started, drop by the [Casters for Hire Discord](https://discord.gg/H3DEyST). Hop on in there to get more info about the tool and help with setup and usage.
+
 ## First Time Setup Tutorial
 This tutorial is written for Windows systems. The steps on Mac will be similar, but the installation procedure is different.
 
