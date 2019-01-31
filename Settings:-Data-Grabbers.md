@@ -5,7 +5,7 @@ Right now, Heroes Lounge is the only supported data grabber. When more are added
 ![Heroes Lounge Data Grabber](https://i.imgur.com/CCGZXqp.png)
 
 ### One-Click Setup
-The easiest way to use the HL data grabber is to use the One-Click Setup button.
+The easiest way to use the HL data grabber is to use the One-Click Setup buttons.
 
 1. Find the match ID from the Heroes Lounge website (`https://heroeslounge.gg/match/view/[the number is the ID]`)
 2. Type that in to Match ID
