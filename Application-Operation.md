@@ -13,7 +13,7 @@ D) Update button. Click this to snapshot data and send it to the overlays.
 
 The operations for the various application sections are listed on separate pages:
 * Settings and Config
-* General Data
+* [General Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-General-Data)
 * Team Data
 * Match Data
 * Tournament Data
