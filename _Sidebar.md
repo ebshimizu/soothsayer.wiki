@@ -8,7 +8,7 @@
   * [Team Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Team-Data)
   * [Match Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Match-Data)
   * [Tournament Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Tournament-Data)
-  * Stats
+  * [Stats](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Stats)
   * Ticker
   * [Overlay Setup](https://github.com/ebshimizu/soothsayer/wiki/Overlay-Usage)
   * Text File Output
