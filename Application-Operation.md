@@ -16,7 +16,7 @@ The operations for the various application sections are listed on separate pages
   * Data Sources
   * Data Grabbers
 * [General Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-General-Data)
-* Team Data
+* [Team Data](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Team-Data)
 * Match Data
 * Tournament Data
 * Stats
