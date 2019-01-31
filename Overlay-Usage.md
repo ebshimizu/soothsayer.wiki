@@ -19,6 +19,9 @@ In order to load the overlays, **you must have Soothsayer open before OBS**. If 
 * `red-team-logo.html`
   * Auto-sized red team logo.
   * Required Resolution: none, 1:1 aspect ratio suggested
+* `logo.html`
+  * Auto-sized Event Logo.
+  * Required Resolution: none, 1:1 aspect ratio suggested
 * `draft.html`
   * In-draft HUD displaying team names and current match score
   * Required Resolution: 1920 x 1080
@@ -59,4 +62,20 @@ In order to load the overlays, **you must have Soothsayer open before OBS**. If 
   * Base style is for demo only; you'll want to theme this for actual use.
   * Displays a popup containing player name, hero, and hero portrait.
   * Display mode controlled by options in-app
+  * Required Resolution: 1920 x 1080
+* `ticker-lower-third.html`
+  * [The Ticker](https://github.com/ebshimizu/soothsayer/wiki/Operation:-Ticker)
+  * No default style
+  * Required Resolution: 1920 x 1080
+* `tournament-standings.html`
+  * [Tournament](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Tournament-Data)
+  * No default style
+  * Required Resolution: 1920 x 1080
+* `tournament-bracket.html`
+  * [Tournament](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Tournament-Data)
+  * No default style
+  * Required Resolution: 1920 x 1080
+* `hots-player-profile.html`
+  * [Stats](https://github.com/ebshimizu/soothsayer/wiki/Operate:-Stats)
+  * No default style
   * Required Resolution: 1920 x 1080
