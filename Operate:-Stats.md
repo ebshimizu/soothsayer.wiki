@@ -2,6 +2,8 @@ Soothsayer currently provides two types of stat-enabled overlays for Hots.
 In order to use these, you will first need to load and enable a [Stats Source](https://github.com/ebshimizu/soothsayer/wiki/Settings:-Stats-Sources).
 Multiple instances of each overlay can be used in this section. Each connected overlay will have its own set of controls and display separate sets of data. Controls will only appear if the relevant overlay is connected.
 
+If the controls in these sections hang, there may be a problem with the Stat Source. See [Stats Source](https://github.com/ebshimizu/soothsayer/wiki/Settings:-Stats-Sources) for details.
+
 ## Lower Third - Draft
 ![Lower Third - Draft Stats](https://i.imgur.com/yIkvwYu.png)
 
