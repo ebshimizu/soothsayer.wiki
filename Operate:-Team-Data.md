@@ -19,7 +19,7 @@ The team data tab displays information for each team, and provides controls for 
 * **Clear Players** - Clears the player and hero fields (for hots).
 * **Clear All** - Clears everything listed under Blue Team and Red Team
 
-### Team Data
+### Players, Names, and Logos
 
 * **Team Logo** - This can be a standard url (http) or a local file. Use the browse button to find a local file.
 * **Player fields** - If there are any players in the Player Pool, they will show up as shortcuts if the address book icon is clicked. If there are no players in the pool, there will be no shortcuts in the menu.
