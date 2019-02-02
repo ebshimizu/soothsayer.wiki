@@ -1,5 +1,6 @@
 * [Application Setup](https://github.com/ebshimizu/soothsayer/wiki/Application-Setup)
 * [Using Themes](https://github.com/ebshimizu/soothsayer/wiki/Using-Themes)
+* [Overlay Usage](https://github.com/ebshimizu/soothsayer/wiki/Overlay-Usage)
 * [Application Operation](https://github.com/ebshimizu/soothsayer/wiki/Application-Operation)
   * [Settings and Config](https://github.com/ebshimizu/soothsayer/wiki/Settings:-Config-and-Options)
     * [Stats Sources](https://github.com/ebshimizu/soothsayer/wiki/Settings:-Stats-Sources)
