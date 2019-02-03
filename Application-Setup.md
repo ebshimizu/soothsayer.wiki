@@ -60,4 +60,4 @@ Soothsayer operates by setting up a socket.io server on port 3005 of your machin
 
 ## Uninstalling
 
-You can remove Soothsayer using the standard Windows Add/Remove Programs window. Soothsayer may leave settings data on disk. To delete those as well, delete the `C:\Users\[Your username]\AppData\Roaming\Soothsayer` folder. If you just want to reset your settings (i.e. the app has trouble loading), navigate into that folder and just delete the `Settings` file.
+You can remove Soothsayer using the standard Windows Add/Remove Programs window. Soothsayer may leave settings data on disk. To delete those as well, delete the `C:\Users\[Your username]\AppData\Roaming\Soothsayer` folder. If you just want to reset your settings (i.e. the app has trouble loading), navigate into that folder and just delete the `Settings` file. On macOS the settings folder is located in the user's Library folder (I believe, have to look that up)
