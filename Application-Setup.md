@@ -57,3 +57,7 @@ I've kept my files right next to the app's install location. You don't necessari
 ### Why do I need to let the app through the firewall?
 
 Soothsayer operates by setting up a socket.io server on port 3005 of your machine. It uses this so that overlays set up in OBS can communicate with the application and retrieve data from the main app. This communication layer needs to be unblocked to run properly. Note that this socket will be accessible to anyone on your local network, however if they try to access it they'll only get Soothsayer data back.
+
+## Uninstalling
+
+You can remove Soothsayer using the standard Windows Add/Remove Programs window. Soothsayer may leave settings data on disk. To delete those as well, delete the `C:\Users\[Your username]\AppData\Roaming\Soothsayer` folder. If you just want to reset your settings (i.e. the app has trouble loading), navigate into that folder and just delete the `Settings` file.
