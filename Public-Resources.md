@@ -1,6 +1,6 @@
 ## Themes
 
-* Caster Love (by [Crow](http://twitter.com/watch_crow)) - Current version: 1.4.0
+* Caster Love (by [Crow](http://twitter.com/watch_crow)) - Current version: 1.4.1
   * HD Webcam Frames: http://falindrith.me/soothsayer/caster-love.zip
   * SD Webcam Frames: http://falindrith.me/soothsayer/caster-love-sd.zip
 
