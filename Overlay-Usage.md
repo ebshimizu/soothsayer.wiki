@@ -2,7 +2,7 @@ This is a list of the core template files that Soothsayer uses to generate overl
 
 ![Open Overlay Location Button](https://i.imgur.com/fpIgtot.png)
 
-Overlays should be added to OBS as a Browser Source using the Local File option and no custom CSS. Use the recommended resolutions as the browser source size. If no resolution is listed, use any size that satisfies the given aspect ratio. 
+Overlays should be added to OBS as a Browser Source using the Local File option, no custom CSS, and should be set to NOT refresh on source visible. Use the recommended resolutions as the browser source size. If no resolution is listed, use any size that satisfies the given aspect ratio. 
 
 If you are using team logos, make sure they are on the same disk partition, OBS cannot load local resources specified with the `file:///` protocol, so the tool uses relative paths that only resolve if they're on the same partition.
 
